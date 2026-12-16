@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TWIN ATLAS — Mirror-Mark Hunt · 12 Scenes, 119 Differences</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #17122b radial-gradient(1100px 620px at 50% 30%, #2c2154 0%, #17122b 70%);
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, 'Times New Roman', serif; overflow: hidden;
+  }
+  #stage { position: relative; }
+  canvas {
+    display: block; border-radius: 14px;
+    box-shadow: 0 24px 70px rgba(0,0,0,0.65), 0 0 0 3px #3a2c66, 0 0 44px rgba(124,93,250,0.25);
+    cursor: crosshair; background: #221a42;
+  }
+</style>
+</head>
+<body>
+<div id="stage">
+  <canvas id="game" width="1280" height="720"
+    aria-label="Twin Atlas spot the difference game: click a difference on either picture"></canvas>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
